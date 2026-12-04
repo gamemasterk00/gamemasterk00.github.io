@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@gm_k.00</title>
+    <link rel="stylesheet" href="./assets/base.css" />
+    <link rel="stylesheet" href="./assets/portal.css" />
+  </head>
+  <body>
+    <main id="portal-app" class="archive-shell" data-portal-ready="false">
+      <header class="portal-header">
+        <a
+          class="gm-channel-pill"
+          data-gm-channel-link
+          href="https://www.instagram.com/gm_k.00/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Instagram @gm_k.00
+        </a>
+      </header>
+
+      <section id="active-stages-section" hidden>
+        <div class="section-heading">
+          <h2>현재 진행 중인 작품</h2>
+        </div>
+        <div class="stage-list" data-active-stages></div>
+      </section>
+
+      <section id="completed-stages-section" hidden>
+        <div class="section-heading">
+          <h2>역대 완결 작품 및 최종 우승자</h2>
+        </div>
+        <div class="stage-list" data-completed-stages></div>
+      </section>
+
+      <section class="panel-card empty-state-box" data-empty-state hidden>
+        <h2>현재 등재된 작품 기록이 없습니다</h2>
+        <p>
+          새로운 작품과 미션은 공식 인스타그램(@gm_k.00) 릴스를 통해 개시됩니다.
+        </p>
+      </section>
+
+      <footer class="archive-footer">
+        <p class="archive-disclaimer">
+          이 이야기는 창작된 픽션입니다. 실제 여행 상품이나 경품 이벤트가 아닙니다.
+        </p>
+      </footer>
+    </main>
+    <script type="module" src="./assets/portal.js"></script>
+  </body>
+</html>

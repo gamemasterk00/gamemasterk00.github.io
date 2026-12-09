@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "capabilities": [
+    "stage-summary-v1"
+  ],
+  "channelHandle": "@gm_k.00",
+  "instagramUrl": "https://www.instagram.com/gm_k.00/",
+  "archiveUrl": "https://gamemasterk00.github.io",
+  "stages": [
+    {
+      "stageNumber": 1,
+      "slug": "cabin-301",
+      "title": "301호",
+      "subtitle": "밤 11:59, PIER 9 · 이름 없는 배",
+      "status": "live",
+      "currentEpisode": 5,
+      "participantCount": 5,
+      "theme": {
+        "accentColor": "#d8b25e",
+        "accentSoft": "rgba(216, 178, 94, 0.16)",
+        "bgTone": "#04070c",
+        "badgeLabel": "STAGE 01 · CABIN 301",
+        "labels": {
+          "participant": "탑승객",
+          "episodesTitle": "공개 회차 릴스 기록",
+          "scoreboardTitle": "집계 현황",
+          "leaderboardTitle": "떠도는 자들 기여 순위",
+          "finaleTitle": "최종 우승자 및 헌정 영상"
+        }
+      },
+      "winner": null
+    }
+  ]
+}

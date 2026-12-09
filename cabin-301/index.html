@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko" style="--stage-accent: #d8b25e; --stage-accent-soft: rgba(216, 178, 94, 0.16); --stage-bg-tone: #04070c;">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>301호</title>
+    <link rel="stylesheet" href="../assets/base.css" />
+    <link rel="stylesheet" href="../assets/stage-board.css" />
+  </head>
+  <body>
+    <main id="stage-app" class="archive-shell" data-stage-ready="false">
+      <nav class="stage-topbar">
+        <a class="back-link" href="../" data-back-to-portal>← 포털 허브로 돌아가기</a>
+        <a
+          class="gm-channel-pill"
+          data-gm-channel-link
+          href="https://www.instagram.com/gm_k.00/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          @gm_k.00
+        </a>
+      </nav>
+
+      <header class="stage-hero">
+        <div class="stage-hero-badges">
+          <span class="gm-badge" data-stage-badge>STAGE 01 · CABIN 301</span>
+          <span class="stage-status-pill" data-stage-status></span>
+        </div>
+        <h1 class="stage-title" data-stage-title>301호</h1>
+        <p class="stage-subtitle" data-stage-subtitle>밤 11:59, PIER 9 · 이름 없는 배</p>
+        <div class="stage-quick-stats" data-stage-quick-stats></div>
+      </header>
+
+      <section id="custom-slot-section" class="panel-card custom-slot-card" data-custom-slot hidden></section>
+
+      <section class="board-section" data-episodes-section>
+        <div class="section-heading">
+          <h2 data-episodes-heading>공개 회차 릴스 기록</h2>
+        </div>
+        <div class="episodes-list" data-episodes-list></div>
+      </section>
+
+
+      <section class="board-section" data-scoreboard-section>
+        <div class="section-heading">
+          <h2 data-scoreboard-heading>집계 현황</h2>
+        </div>
+        <div class="score-cards-grid" data-scoreboard-cards></div>
+        <div class="panel-card score-rows-wrap" data-scoreboard-rows-wrap hidden>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>구분</th>
+                <th>집계 수치</th>
+              </tr>
+            </thead>
+            <tbody data-scoreboard-rows></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="board-section" data-roster-section>
+        <div class="section-heading">
+          <h2 data-roster-heading></h2>
+          <span class="count-caption" data-roster-count></span>
+        </div>
+        <div class="panel-card roster-card">
+          <div class="search-bar-wrap">
+            <input
+              type="search"
+              class="search-input"
+              data-roster-search
+              aria-label="명부 검색"
+              autocomplete="off"
+            />
+          </div>
+          <div class="table-scroll">
+            <table class="data-table roster-table">
+              <thead>
+                <tr data-roster-header></tr>
+              </thead>
+              <tbody data-roster-body></tbody>
+            </table>
+          </div>
+          <p class="empty-inline" data-roster-empty hidden>일치하는 명부 기록이 없습니다.</p>
+          <div class="load-more-wrap">
+            <button type="button" class="load-more-btn" data-roster-more hidden>더 보기</button>
+          </div>
+        </div>
+      </section>
+
+
+      <footer class="archive-footer">
+        <p class="archive-disclaimer">
+          이 이야기는 창작된 픽션입니다. 실제 여행 상품이나 경품 이벤트가 아닙니다.
+        </p>
+      </footer>
+    </main>
+    <script type="module" src="../assets/stage-board.js"></script>
+  </body>
+</html>

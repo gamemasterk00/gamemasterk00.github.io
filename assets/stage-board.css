@@ -1,0 +1,382 @@
+.stage-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.back-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  padding: 6px 0;
+}
+
+.back-link:hover {
+  color: var(--stage-accent);
+}
+
+.stage-hero {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.stage-hero-badges {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.stage-status-pill {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  color: var(--text-secondary);
+}
+
+.stage-title {
+  margin: 0;
+  font-size: 1.55rem;
+  font-weight: 800;
+}
+
+.stage-subtitle {
+  margin: 6px 0 14px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  word-break: keep-all;
+}
+
+.stage-quick-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 0.83rem;
+  color: var(--text-secondary);
+}
+
+.stage-quick-stats strong {
+  color: var(--text-primary);
+}
+
+.custom-slot-card {
+  margin-top: 22px;
+  border-color: var(--stage-accent);
+}
+
+.slot-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.slot-title {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 700;
+}
+
+.slot-stat {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--stage-accent);
+}
+
+.slot-progress-track {
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.slot-progress-fill {
+  height: 100%;
+  background: var(--stage-accent);
+}
+
+.slot-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(15, 1fr);
+  gap: 4px;
+}
+
+.slot-cell {
+  height: 8px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.slot-cell.is-active {
+  background: var(--stage-accent);
+}
+
+.episodes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.episode-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+}
+
+.episode-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.episode-label {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.episode-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.reel-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  padding: 8px 13px;
+  border-radius: 10px;
+  border: 1px solid var(--stage-accent);
+  background: var(--stage-accent-soft);
+  color: var(--stage-accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.score-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.metric-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.metric-label {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.metric-value {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--stage-accent);
+}
+
+.search-bar-wrap {
+  margin-bottom: 12px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: rgba(0, 0, 0, 0.28);
+  color: var(--text-primary);
+  font-size: 0.88rem;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--stage-accent);
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+}
+
+.data-table th,
+.data-table td {
+  padding: 10px 8px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.data-table th {
+  color: var(--text-secondary);
+  font-size: 0.76rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.data-table th.is-emphasis,
+.data-table td.is-emphasis {
+  color: var(--stage-accent);
+  font-weight: 800;
+}
+
+.data-table td[data-column-value] {
+  white-space: nowrap;
+}
+
+.handle-cell {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-weight: 600;
+}
+
+.unit-pill {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.72rem;
+  border: 1px solid var(--border-strong);
+  color: var(--text-secondary);
+}
+
+.count-caption {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.empty-inline {
+  margin: 12px 0 0;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  word-break: keep-all;
+}
+
+.load-more-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.load-more-btn {
+  padding: 8px 18px;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.load-more-btn:hover {
+  border-color: var(--stage-accent);
+  color: var(--stage-accent);
+}
+
+.roster-table td:first-child {
+  color: var(--stage-accent);
+  font-weight: 800;
+}
+
+.pending-title {
+  margin: 0 0 4px;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.pending-desc {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.84rem;
+  word-break: keep-all;
+}
+
+.finale-winner-box {
+  margin-bottom: 16px;
+}
+
+.finale-winner-handle {
+  margin: 10px 0 4px;
+  font-size: 1.35rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  color: var(--stage-accent);
+}
+
+.finale-dedication {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.journey-list {
+  margin: 0 0 16px;
+  padding-left: 20px;
+  color: var(--text-primary);
+  font-size: 0.86rem;
+}
+
+.journey-list li {
+  margin-bottom: 4px;
+}
+
+.respect-video-wrap {
+  margin-bottom: 14px;
+}
+
+.respect-video-player {
+  width: 100%;
+  max-height: 540px;
+  border-radius: 12px;
+  background: #000;
+  border: 1px solid var(--border-subtle);
+}
+
+.archive-footer p,
+.archive-disclaimer,
+.finale-dedication,
+.episode-label {
+  word-break: keep-all;
+}
+
+@media (max-width: 639px) {
+  .score-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .score-cards-grid .metric-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .data-table {
+    font-size: 0.78rem;
+  }
+
+  .data-table th,
+  .data-table td {
+    padding: 8px 6px;
+  }
+
+  .data-table th {
+    font-size: 0.71rem;
+  }
+}

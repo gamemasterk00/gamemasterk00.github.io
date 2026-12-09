@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "capabilities": [
+    "episode-metrics",
+    "roster",
+    "leaderboard-columns",
+    "finale-respect-video",
+    "custom-slot"
+  ],
+  "stage": {
+    "stageNumber": 1,
+    "slug": "cabin-301",
+    "title": "301호",
+    "subtitle": "밤 11:59, PIER 9 · 이름 없는 배",
+    "status": "live",
+    "currentEpisode": 5,
+    "participantCount": 5,
+    "theme": {
+      "accentColor": "#d8b25e",
+      "accentSoft": "rgba(216, 178, 94, 0.16)",
+      "bgTone": "#04070c",
+      "badgeLabel": "STAGE 01 · CABIN 301",
+      "labels": {
+        "participant": "탑승객",
+        "episodesTitle": "공개 회차 릴스 기록",
+        "scoreboardTitle": "집계 현황",
+        "leaderboardTitle": "떠도는 자들 기여 순위",
+        "finaleTitle": "최종 우승자 및 헌정 영상"
+      }
+    },
+    "winner": null
+  },
+  "episodes": [
+    {
+      "episodeId": "ep01",
+      "episodeNumber": 1,
+      "label": "1회차 · 초대",
+      "instagramUrl": "https://www.instagram.com/reel/DghqlsJOJ2E/",
+      "metrics": [
+        {
+          "label": "유효 승선",
+          "value": 5
+        },
+        {
+          "label": "문밖 대기",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "episodeId": "ep02",
+      "episodeNumber": 2,
+      "label": "2회차 · 301번째",
+      "instagramUrl": "https://www.instagram.com/reel/DgkW1PqMlvl/",
+      "metrics": [
+        {
+          "label": "유효 잠금",
+          "value": 1
+        },
+        {
+          "label": "소등 데크",
+          "value": "B"
+        },
+        {
+          "label": "신규 승선",
+          "value": 0
+        },
+        {
+          "label": "문밖 편입",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "episodeId": "ep03",
+      "episodeNumber": 3,
+      "label": "3회차 · 비상등",
+      "instagramUrl": "https://www.instagram.com/reel/Dgm_RpqM1Py/",
+      "metrics": []
+    },
+    {
+      "episodeId": "ep04",
+      "episodeNumber": 4,
+      "label": "4회차 · 마지막 문",
+      "instagramUrl": "https://www.instagram.com/reel/Dgpk1scChv-/",
+      "metrics": []
+    },
+    {
+      "episodeId": "ep05",
+      "episodeNumber": 5,
+      "label": "5회차 · 다섯 개의 항해등",
+      "instagramUrl": "https://www.instagram.com/reel/DgsL4G8PjXb/",
+      "metrics": []
+    }
+  ],
+  "scoreboard": {
+    "cards": [
+      {
+        "label": "탑승객",
+        "value": 5,
+        "unit": "명",
+        "episodeNumber": 1
+      },
+      {
+        "label": "문밖 대기",
+        "value": 0,
+        "unit": "명",
+        "episodeNumber": 1
+      },
+      {
+        "label": "탑승객",
+        "value": 5,
+        "unit": "명",
+        "episodeNumber": 2
+      },
+      {
+        "label": "떠도는 자들",
+        "value": 0,
+        "unit": "명",
+        "episodeNumber": 2
+      }
+    ],
+    "rows": [
+      {
+        "metric": "유효 승선",
+        "value": 5,
+        "episodeNumber": 1
+      },
+      {
+        "metric": "문밖 대기",
+        "value": 0,
+        "episodeNumber": 1
+      },
+      {
+        "metric": "탑승객",
+        "value": 5,
+        "episodeNumber": 2
+      },
+      {
+        "metric": "떠도는 자들",
+        "value": 0,
+        "episodeNumber": 2
+      }
+    ]
+  },
+  "roster": {
+    "title": "탑승객 명부 (선실 1~300)",
+    "columns": [
+      {
+        "key": "cabin",
+        "label": "선실"
+      },
+      {
+        "key": "handle",
+        "label": "아이디"
+      },
+      {
+        "key": "status",
+        "label": "상태"
+      }
+    ],
+    "searchPlaceholder": "선실 번호 또는 아이디 검색",
+    "pageSize": 25,
+    "totalEntries": 5,
+    "entries": [
+      {
+        "maskedHandle": "@pe***ea",
+        "displayHandle": "@pe***ea",
+        "values": {
+          "cabin": 1,
+          "status": "승선"
+        }
+      },
+      {
+        "maskedHandle": "@p_***99",
+        "displayHandle": "@p_***99",
+        "values": {
+          "cabin": 2,
+          "status": "승선"
+        }
+      },
+      {
+        "maskedHandle": "@ye***.y",
+        "displayHandle": "@ye***.y",
+        "values": {
+          "cabin": 5,
+          "status": "승선"
+        }
+      },
+      {
+        "maskedHandle": "@2c***os",
+        "displayHandle": "@2c***os",
+        "values": {
+          "cabin": 13,
+          "status": "승선"
+        }
+      },
+      {
+        "maskedHandle": "@yo***i_",
+        "displayHandle": "@yo***i_",
+        "values": {
+          "cabin": 30,
+          "status": "승선"
+        }
+      }
+    ]
+  },
+  "leaderboard": null,
+  "finale": {
+    "published": false
+  },
+  "customSlot": null
+}
